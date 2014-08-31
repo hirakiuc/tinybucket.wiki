@@ -37,4 +37,54 @@ end
 pull_request = repo.pull_request(pull_request_id)
 ```
 
-### 
+### watchers
+
+```
+watchers = repo.watchers
+```
+
+### forks
+
+```
+forks = repo.forks
+```
+
+### commits
+
+```
+commits = repo.commits
+```
+
+### commit
+
+```
+commit = repo.commit(commit_id)
+```
+
+### branch_restrictions
+
+```
+restrictions = repo.branch_restrictions
+```
+
+### branch_restriction
+
+```
+restriction = repo.branch_restriction(restriction_id)
+```
+
+### diff
+
+```
+diff = repo.diff(spec)
+```
+
+`spec` means that `A specification such as a branch name, revision, or commit SHA`.
+
+### patch
+
+```
+patch = repo.patch(spec)
+```
+
+`spec` means that `A specification such as a branch name, revision, or commit SHA`.
