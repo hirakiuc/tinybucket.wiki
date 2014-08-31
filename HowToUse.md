@@ -19,6 +19,8 @@ repo = bucket.repo('owner', 'slug')
 repo.load
 ```
 
+[How to use Repository](HowToUse Repository)
+
 ## Team
 
 ```
