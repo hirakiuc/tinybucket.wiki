@@ -1,3 +1,5 @@
+The first step to use `tinybucket` gem.
+
 # Entry Point
 
 ```
@@ -10,40 +12,29 @@ end
 ## Repository
 
 ```
-# get repository model.
+# get Repository model.
 repo = bucket.repo('owner', 'slug')
 
 # just call `load` method if you need more attributes
 repo.load
 ```
 
-### xxx
-
-#### create repository
-
-Not Emplemented Yet...
-
-#### destroy
-
-Not Implemented Yet...
-
-### association methods
-
-#### pull_requests
+## Team
 
 ```
-list = repo.pull_requests
+# get Repository model.
+team = bucket.team('team_name')
 
-# iterate all of pull requests of the repository.
-list.each do |pull_request|
-  p pull_request
-end
+# just call `load` method if you need more attributes
+team.load
 ```
 
-#### pull_request
+## User
 
 ```
-pull_request = repo.pull_request(pull_request_id)
-```
+# get Repository model.
+user = bucket.user('user_name')
 
-#### 
+# just call `load` method if you need more attributes
+user.load
+```
