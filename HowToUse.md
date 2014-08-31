@@ -1,6 +1,6 @@
 The first step to use `tinybucket` gem.
 
-# Entry Point
+At first, you must configure oauth_token/oauth_secret and create Tinybucket::Client instance.
 
 ```
 bucket = Tinybucket.new do |config|
