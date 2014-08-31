@@ -4,7 +4,7 @@ At first, you must configure oauth_token/oauth_secret and create Tinybucket::Cli
 
 ```
 bucket = Tinybucket.new do |config|
-  config.oauth_token  = 'Your OAuth Token'
+  config.oauth_key    = 'Your OAuth Token'
   config.oauth_secret = 'Your OAuth Secret'
 end
 ```
