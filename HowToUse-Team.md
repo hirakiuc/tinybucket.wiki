@@ -9,8 +9,6 @@ team = bucket.repo('team_name')
 team.load
 ```
 
-## xxx
-
 ### members
 
 ```
