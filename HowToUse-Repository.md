@@ -1,6 +1,6 @@
 How To use Repository.
 
-## Repository
+# Repository
 
 ```
 # get repository model.
@@ -10,19 +10,17 @@ repo = bucket.repo('owner', 'slug')
 repo.load
 ```
 
-### xxx
-
-#### create repository
+### create repository
 
 Not Emplemented Yet...
 
-#### destroy
+### destroy
 
 Not Implemented Yet...
 
 ### association methods
 
-#### pull_requests
+### pull_requests
 
 ```
 list = repo.pull_requests
@@ -33,10 +31,10 @@ list.each do |pull_request|
 end
 ```
 
-#### pull_request
+### pull_request
 
 ```
 pull_request = repo.pull_request(pull_request_id)
 ```
 
-#### 
+### 
