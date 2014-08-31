@@ -31,6 +31,8 @@ team = bucket.team('team_name')
 team.load
 ```
 
+[How to use Team](HowToUse Team)
+
 ## User
 
 ```
@@ -40,3 +42,5 @@ user = bucket.user('user_name')
 # just call `load` method if you need more attributes
 user.load
 ```
+
+[How to use User](HowToUse User)
