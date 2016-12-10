@@ -1,0 +1,185 @@
+# Supported Features
+
+This document describe What apis supported by tinybucket gem.
+
+Ref: https://developer.atlassian.com/bitbucket/api/2/reference/resource/
+
+## Auth
+
+- [ ] OAuth 2.0 support
+
+## Apis
+
+- account
+  - [ ] /2.0/account/{username}/addons
+  - [ ] /2.0/account/{username}/addons/{encoded_context_id}
+  - [ ] /2.0/account/{username}/addons/{encoded_context_id}/refresh
+- addon
+  - [ ] /2.0/addon
+  - [ ] /2.0/addon/linkers
+  - [ ] /2.0/addon/linkers/{linker_key}
+  - [ ] /2.0/addon/linkers/{linker_key}/values
+- hook_events
+  - [ ] /2.0/hook_events
+  - [ ] /2.0/hook_events/{subject_type}
+- repositories
+  - [ ] /2.0/repositories
+  - [ ] /2.0/repositories/{username}
+  - [ ] /2.0/repositories/{username}/{repo_slug}
+  - branch-restrictions
+    - [ ] /2.0/repositories/{username}/{repo_slug}/branch-restrictions
+    - [ ] /2.0/repositories/{username}/{repo_slug}/branch-restrictions/{id}
+  - commit
+    - {node}
+      - [ ] /2.0/repositories/{username}/{repo\_slug}/commit/{node}/approve
+      - [ ] /2.0/repositories/{username}/{repo\_slug}/commit/{node}/statuses
+      - [ ] /2.0/repositories/{username}/{repo\_slug}/commit/{node}/statuses/build
+      - [ ] /2.0/repositories/{username}/{repo\_slug}/commit/{node}/statuses/build/{key}
+    - {revision}
+      - [ ] /2.0/repositories/{username}/{repo\_slug}/commit/{revision}
+    - {sha}
+      - [ ] /2.0/repositories/{username}/{repo\_slug}/commit/{sha}/comments
+      - [ ] /2.0/repositories/{username}/{repo\_slug}/commit/{sha}/comments/{comment_id}
+  - commits
+    - [ ] /2.0/repositories/{username}/{repo_slug}/commits
+    - [ ] /2.0/repositories/{username}/{repo_slug}/commits/{revision}
+  - components
+    - [ ] /2.0/repositories/{username}/{repo_slug}/components
+    - [ ] /2.0/repositories/{username}/{repo_slug}/components/{components_id}
+  - default-reviewers
+    - [ ] /2.0/repositories/{username}/{repo_slug}/default-reviewers
+    - [ ] /2.0/repositories/{username}/{repo_slug}/default-reviewers/{target_username}
+  - diff
+    - [ ] /2.0/repositories/{username}/{repo_slug}/diff/{spec}
+  - downloads
+    - [ ] /2.0/repositories/{username}/{repo_slug}/downloads
+    - [ ] /2.0/repositories/{username}/{repo_slug}/downloads/{filename}
+  - forks
+    - [ ] /2.0/repositories/{username}/{repo_slug}/forks
+  - hooks
+    - [ ] /2.0/repositories/{username}/{repo_slug}/hooks
+    - [ ] /2.0/repositories/{username}/{repo_slug}/hooks/{uid}
+  - issues
+    - [ ] /2.0/repositories/{username}/{repo_slug}/issues
+    - [ ] /2.0/repositories/{username}/{repo_slug}/issues/{issue_id}
+    - attachments
+      - [ ] /2.0/repositories/{username}/{repo_slug}/issues/{issue_id}/attachments
+      - [ ] /2.0/repositories/{username}/{repo_slug}/issues/{issue_id}/attachments/{path}
+    - comments
+      - [ ] /2.0/repositories/{username}/{repo_slug}/issues/{issue_id}/comments
+      - [ ] /2.0/repositories/{username}/{repo_slug}/issues/{issue_id}/comments/{comment_id}
+    - vote
+      - [ ] /2.0/repositories/{username}/{repo_slug}/issues/{issue_id}/vote
+    - watch
+      - [ ] /2.0/repositories/{username}/{repo_slug}/issues/{issue_id}/watch
+  - milestones
+    - [ ] /2.0/repositories/{username}/{repo_slug}/milestones
+    - [ ] /2.0/repositories/{username}/{repo_slug}/milestones/{milestone_id}
+  - patch
+    - [ ] /2.0/repositories/{username}/{repo_slug}/patch/{spec}
+  - pipelines
+    - [ ] /2.0/repositories/{username}/{repo_slug}/pipelines/
+    - [ ] /2.0/repositories/{username}/{repo_slug}/pipelines/{pipeline_uuid}
+    - steps
+      - [ ] /2.0/repositories/{username}/{repo_slug}/pipelines/{pipeline_uuid}/steps
+      - [ ] /2.0/repositories/{username}/{repo_slug}/pipelines/{pipeline_uuid}/steps/{step_uuid}
+      - [ ] /2.0/repositories/{username}/{repo_slug}/pipelines/{pipeline_uuid}/steps/{step_uuid}/log
+    - stopPipeline
+      - [ ] /2.0/repositories/{username}/{repo_slug}/pipelines/{pipeline_uuid}/steps/{step_uuid}/stopPipeline
+  - pipelines_config
+    - [ ] /2.0/repositories/{username}/{repo_slug}/pipeline_config
+    - variables
+      - [ ] /2.0/repositories/{username}/{repo_slug}/pipeline_config/variables
+      - [ ] /2.0/repositories/{username}/{repo_slug}/pipeline_config/variables/{variable_uuid}
+  - pullrequests
+    - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests
+    - activity
+      - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests/activity
+      - {pull_request_id}
+        - activity
+          - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests/{pull_request_id}/activity
+        - approve
+          - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests/{pull_request_id}/approve
+        - comments
+          - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests/{pull_request_id}/comments
+          - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests/{pull_request_id}/comments/{comment_id}
+        - commits
+          - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests/{pull_request_id}/commits
+        - decline
+          - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests/{pull_request_id}/decline
+        - diff
+          - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests/{pull_request_id}/diff
+        - merge
+          - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests/{pull_request_id}/merge
+        - patch
+          - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests/{pull_request_id}/patch
+        - statuses
+          - [ ] /2.0/repositories/{username}/{repo_slug}/pullrequests/{pull_request_id}/statuses
+  - refs
+    - branches
+      - [ ] /2.0/repositories/{username}/{repo_slug}/branches
+      - [ ] /2.0/repositories/{username}/{repo_slug}/branches/{name}
+    - tags
+      - [ ] /2.0/repositories/{username}/{repo_slug}/tags
+      - [ ] /2.0/repositories/{username}/{repo_slug}/tags/{name}
+  - versions
+    - [ ] /2.0/repositories/{username}/{repo_slug}/versions
+    - [ ] /2.0/repositories/{username}/{repo_slug}/versions/{version_id}
+  - watchers
+    - [ ] /2.0/repositories/{username}/{repo_slug}/watchers
+- snippets
+  - [ ] /2.0/snippets
+  - [ ] /2.0/snippets/{username}
+  - {encoded_id}
+    - [ ] /2.0/snippets/{username}/{encoded_id}
+    - comments
+      - [ ] /2.0/snippets/{username}/{encoded_id}/comments
+      - [ ] /2.0/snippets/{username}/{encoded_id}/comments/{comment_id}
+    - commits
+      - [ ] /2.0/snippets/{username}/{encoded_id}/commits
+      - [ ] /2.0/snippets/{username}/{encoded_id}/commits/{revision}
+    - watch
+      - [ ] /2.0/snippets/{username}/{encoded_id}/watch
+    - watchers
+      - [ ] /2.0/snippets/{username}/{encoded_id}/watchers
+    - {node_id}
+      - [ ] /2.0/snippets/{username}/{encoded_id}/{node_id}
+      - [ ] /2.0/snippets/{username}/{encoded_id}/{node_id}/files/{path}
+    - {revision}
+      - [ ] /2.0/snippets/{username}/{encoded_id}/{revision}/diff
+      - [ ] /2.0/snippets/{username}/{encoded_id}/{revision}/patch
+- teams
+  - [ ] /2.0/teams
+  - {owner}
+    - [ ] /2.0/teams/{owner}/projects/
+    - [ ] /2.0/teams/{owner}/projects/{project_key}
+  - {username}
+    - [ ] /2.0/teams/{username}
+    - followers
+      - [ ] /2.0/teams/{username}/followers
+    - following
+      - [ ] /2.0/teams/{username}/following
+    - hooks
+      - [ ] /2.0/teams/{username}/hooks
+      - [ ] /2.0/teams/{username}/hooks/{uid}
+    - members
+      - [ ] /2.0/teams/{username}/members
+    - pipeline_config
+      - [ ] /2.0/teams/{username}/pipeline_config/variables/
+      - [ ] /2.0/teams/{username}/pipeline_config/variables/{variable_uuid}
+    - repositories
+      - [ ] /2.0/teams/{username}/repositories
+- user
+  - [ ] /2.0/user
+  - email
+    - [ ] /2.0/user/emails
+    - [ ] /2.0/user/emails/{email}
+- users
+  - [ ] /2.0/users/{username}
+  - [ ] /2.0/users/{username}/followers
+  - [ ] /2.0/users/{username}/following
+  - [ ] /2.0/users/{username}/hooks
+  - [ ] /2.0/users/{username}/hooks/{uid}
+  - [ ] /2.0/users/{username}/pipelines_config/variables/
+  - [ ] /2.0/users/{username}/pipelines_config/variables/{variable_uuid}
+  - [ ] /2.0/users/{username}/repositories
