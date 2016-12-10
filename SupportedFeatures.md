@@ -1,5 +1,3 @@
-# Supported Features
-
 This document describe What apis supported by tinybucket gem.
 
 Ref: https://developer.atlassian.com/bitbucket/api/2/reference/resource/
