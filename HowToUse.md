@@ -2,7 +2,7 @@ The first step to use `tinybucket` gem.
 
 At first, you must configure oauth_token/oauth_secret and create Tinybucket::Client instance.
 
-```
+```ruby
 bucket = Tinybucket.new do |config|
   config.oauth_key    = 'Your OAuth Token'
   config.oauth_secret = 'Your OAuth Secret'
@@ -11,7 +11,7 @@ end
 
 ## Repository
 
-```
+```ruby
 # get Repository model.
 repo = bucket.repo('owner', 'slug')
 
@@ -23,7 +23,7 @@ repo.load
 
 ## Team
 
-```
+```ruby
 # get Repository model.
 team = bucket.team('team_name')
 
@@ -31,11 +31,22 @@ team = bucket.team('team_name')
 team.load
 ```
 
+```ruby
+role = 'admin'
+teams = bucket.teams(role)
+
+teams.each do |team|
+  puts team.username
+end
+```
+
+=> roleに指定可能な文字列は[ここを参照](https://developer.atlassian.com/bitbucket/api/2/reference/resource/teams).
+
 [How to use Team](HowToUse Team)
 
 ## User
 
-```
+```ruby
 # get Repository model.
 user = bucket.user('user_name')
 
