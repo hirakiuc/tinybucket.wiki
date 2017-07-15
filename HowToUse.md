@@ -40,7 +40,7 @@ teams.each do |team|
 end
 ```
 
-=> roleに指定可能な文字列は[ここを参照](https://developer.atlassian.com/bitbucket/api/2/reference/resource/teams).
+=> Check [the bitbucket document](https://developer.atlassian.com/bitbucket/api/2/reference/resource/teams) about `role`.
 
 [How to use Team](HowToUse Team)
 
