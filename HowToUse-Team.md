@@ -32,3 +32,15 @@ followings = team.following
 ```
 list = team.repos
 ```
+
+### projects
+
+```
+projects = team.projects
+```
+
+### project
+
+```
+project = team.project(project_key)
+```
